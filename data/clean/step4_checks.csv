@@ -1,0 +1,15 @@
+check,result,detail
+"Every completed case is a withdrawal, a guilty plea, a trial or another ending",Pass,
+Expected wd counts add up to the observed total,Pass,"11,331"
+Expected gp counts add up to the observed total,Pass,"9,749"
+Expected collapse counts add up to the observed total,Pass,"1,333"
+Court totals equal the source,Pass,"22,260 completed, 20,524 received"
+Pending cases are about cases received times average days over 365 (a 12-month period),Pass,"pending 7,019 against 7,339; correlation across courts 1.00"
+The count interval matches the exact Poisson interval for a small case,Pass,"approximate 0.54 to 3.89, exact 0.54 to 3.89"
+Journey tables add up to the source,Pass,
+"Trial-date endings split into withdrawn, guilty plea and other",Pass,
+Count-model fits satisfy their score equations,Pass,3 fits
+Bootstrap draws without a northern court are rare,Pass,0 of 2000 drawn out
+Bootstrap intervals are stable across two seeds,Pass,largest gap 0.013
+Court-level predictors do not overlap much,Pass,correlation -0.21
+Rank correlations match pandas,Pass,60 pairs

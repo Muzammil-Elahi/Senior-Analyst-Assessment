@@ -1,0 +1,127 @@
+outcome,model,term,label,estimator,rate_ratio,ci_low,ci_high,share_same_sign,unit_size,unit,draws_used
+all,M1,north,Northern area (against the rest of Ontario),Count model,2.9543704828780752,2.1552529366473383,4.066182868889511,1.0,1.0,yes or no,2000
+all,M1,north,Northern area (against the rest of Ontario),Equal weight,2.677863690662836,1.9661189395941108,3.668756323859162,1.0,1.0,yes or no,2000
+all,M2,north,Northern area (against the rest of Ontario),Count model,2.377310459820761,1.6585241788481146,3.2724124813707607,1.0,1.0,yes or no,2000
+all,M2,immigrant_pct,Immigrants (% of population),Count model,0.8927603788721509,0.6452332254981629,0.9659394859710756,0.9985,12.149814121758297,one standard deviation,2000
+all,M2,north,Northern area (against the rest of Ontario),Equal weight,2.2403340781172743,1.633644360963003,3.0175767799363116,1.0,1.0,yes or no,2000
+all,M2,immigrant_pct,Immigrants (% of population),Equal weight,0.8190302121377595,0.6313132911230832,0.9049513183760919,1.0,12.149814121758297,one standard deviation,2000
+all,M3,north,Northern area (against the rest of Ontario),Count model,2.1669228709393393,1.6559136853715242,2.6767776717100698,1.0,1.0,yes or no,2000
+all,M3,immigrant_pct,Immigrants (% of population),Count model,0.9986573471472223,0.7277270708735393,1.1044483609344735,0.5715,12.149814121758297,one standard deviation,2000
+all,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Count model,0.7872671225807003,0.6840781789835714,0.950727702574538,0.9935,4.067191957624828,one standard deviation,2000
+all,M3,north,Northern area (against the rest of Ontario),Equal weight,2.1761904935481367,1.6416473418576,2.7667260797565585,1.0,1.0,yes or no,2000
+all,M3,immigrant_pct,Immigrants (% of population),Equal weight,0.8943130421123356,0.6965726828063721,0.998436230035644,0.976,12.149814121758297,one standard deviation,2000
+all,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Equal weight,0.8605302244539318,0.7554061056469145,1.0204156967989868,0.9595,4.067191957624828,one standard deviation,2000
+all,M4,north,Northern area (against the rest of Ontario),Count model,1.787574598331498,1.270967048825303,2.6042878148762907,1.0,1.0,yes or no,2000
+all,M4,immigrant_pct,Immigrants (% of population),Count model,0.9185764679888515,0.6443978815822364,0.973069279316031,0.9975,12.149814121758297,one standard deviation,2000
+all,M4,lone_parent_male_pct,Male lone-parent families (% of families),Count model,1.2411223547794832,0.9847865130703599,1.4072515867975695,0.9655,0.4778628895158847,one standard deviation,2000
+all,M4,north,Northern area (against the rest of Ontario),Equal weight,1.7684166368909024,1.2583306005397208,2.5859976849212467,0.9995,1.0,yes or no,2000
+all,M4,immigrant_pct,Immigrants (% of population),Equal weight,0.8277571537694386,0.6204615771171953,0.9044911751995082,1.0,12.149814121758297,one standard deviation,2000
+all,M4,lone_parent_male_pct,Male lone-parent families (% of families),Equal weight,1.1705765423434875,0.9812988963314568,1.338627547651194,0.964,0.4778628895158847,one standard deviation,2000
+stock_loss,M1,north,Northern area (against the rest of Ontario),Count model,1.9701282362535422,1.5154444288832871,2.643302892628152,1.0,1.0,yes or no,2000
+stock_loss,M1,north,Northern area (against the rest of Ontario),Equal weight,2.069665865166842,1.5198790235241142,2.9720096733608163,1.0,1.0,yes or no,2000
+stock_loss,M2,north,Northern area (against the rest of Ontario),Count model,1.6991972460239302,1.2581802208804265,2.3763046605430036,1.0,1.0,yes or no,2000
+stock_loss,M2,immigrant_pct,Immigrants (% of population),Count model,0.9269450484573216,0.7217194336947595,1.0137634743806887,0.951,12.149814121758297,one standard deviation,2000
+stock_loss,M2,north,Northern area (against the rest of Ontario),Equal weight,1.865724669814415,1.3636331931524344,2.6750143689574433,1.0,1.0,yes or no,2000
+stock_loss,M2,immigrant_pct,Immigrants (% of population),Equal weight,0.8903961273119976,0.733913623284777,0.9852046039429833,0.988,12.149814121758297,one standard deviation,2000
+stock_loss,M3,north,Northern area (against the rest of Ontario),Count model,1.6132999411525852,1.2296615629123369,2.2508052020666725,0.9995,1.0,yes or no,2000
+stock_loss,M3,immigrant_pct,Immigrants (% of population),Count model,0.9888667389776001,0.7470100097825826,1.1160031293008128,0.602,12.149814121758297,one standard deviation,2000
+stock_loss,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Count model,0.8673534477529934,0.7314018115373897,1.0469869052329228,0.9275,4.067191957624828,one standard deviation,2000
+stock_loss,M3,north,Northern area (against the rest of Ontario),Equal weight,1.8346684197392813,1.3632835960440588,2.7498860144100226,1.0,1.0,yes or no,2000
+stock_loss,M3,immigrant_pct,Immigrants (% of population),Equal weight,0.9368084458653557,0.7636259677721028,1.0737137573885185,0.8235,12.149814121758297,one standard deviation,2000
+stock_loss,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Equal weight,0.9168645992138974,0.7626521517598994,1.0738051973670624,0.856,4.067191957624828,one standard deviation,2000
+stock_loss,M4,north,Northern area (against the rest of Ontario),Count model,1.3724671381624516,0.94417950341677,2.2400304271385116,0.955,1.0,yes or no,2000
+stock_loss,M4,immigrant_pct,Immigrants (% of population),Count model,0.9474073492794697,0.7288372062758095,1.0187833638317203,0.938,12.149814121758297,one standard deviation,2000
+stock_loss,M4,lone_parent_male_pct,Male lone-parent families (% of families),Count model,1.177398125859225,0.9368479345146097,1.3473988774904024,0.9135,0.4778628895158847,one standard deviation,2000
+stock_loss,M4,north,Northern area (against the rest of Ontario),Equal weight,1.526320707661544,0.9686638936477447,2.499414232316723,0.9635,1.0,yes or no,2000
+stock_loss,M4,immigrant_pct,Immigrants (% of population),Equal weight,0.8984431009966786,0.7262240012797329,0.9686219138260481,0.9995,12.149814121758297,one standard deviation,2000
+stock_loss,M4,lone_parent_male_pct,Male lone-parent families (% of families),Equal weight,1.1430409894554012,0.9405793196773368,1.3649578534111402,0.9115,0.4778628895158847,one standard deviation,2000
+store_damage,M1,north,Northern area (against the rest of Ontario),Count model,4.372245809714954,2.887755673274994,6.687532987695219,1.0,1.0,yes or no,2000
+store_damage,M1,north,Northern area (against the rest of Ontario),Equal weight,3.759531930876095,2.4425227884025005,5.639903288322278,1.0,1.0,yes or no,2000
+store_damage,M2,north,Northern area (against the rest of Ontario),Count model,2.7251310529275115,1.90909421795167,3.910067094266255,1.0,1.0,yes or no,2000
+store_damage,M2,immigrant_pct,Immigrants (% of population),Count model,0.7666511851638391,0.5838233182972599,0.8603290489225669,1.0,12.149814121758297,one standard deviation,2000
+store_damage,M2,north,Northern area (against the rest of Ontario),Equal weight,2.85664824677358,1.9296919375154098,4.267123284046866,1.0,1.0,yes or no,2000
+store_damage,M2,immigrant_pct,Immigrants (% of population),Equal weight,0.7353966551456491,0.5825797644138264,0.8400737658617887,1.0,12.149814121758297,one standard deviation,2000
+store_damage,M3,north,Northern area (against the rest of Ontario),Count model,2.5264841778079123,1.8862977562233831,3.4911310508096323,1.0,1.0,yes or no,2000
+store_damage,M3,immigrant_pct,Immigrants (% of population),Count model,0.8537878731151283,0.6471048683919964,0.9723659103157113,0.993,12.149814121758297,one standard deviation,2000
+store_damage,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Count model,0.8042696255643811,0.704877942543522,0.9846538872829144,0.9795,4.067191957624828,one standard deviation,2000
+store_damage,M3,north,Northern area (against the rest of Ontario),Equal weight,2.8188078587624985,1.8518318153636755,4.35938704675464,1.0,1.0,yes or no,2000
+store_damage,M3,immigrant_pct,Immigrants (% of population),Equal weight,0.765689215812562,0.5659776229841935,0.8882059329252248,1.0,12.149814121758297,one standard deviation,2000
+store_damage,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Equal weight,0.9333714649497076,0.7697536099813851,1.234587335515333,0.695,4.067191957624828,one standard deviation,2000
+store_damage,M4,north,Northern area (against the rest of Ontario),Count model,2.250388898873836,1.491710793589924,3.614915762490914,1.0,1.0,yes or no,2000
+store_damage,M4,immigrant_pct,Immigrants (% of population),Count model,0.7806651787018151,0.5875116530217122,0.8907576499303587,1.0,12.149814121758297,one standard deviation,2000
+store_damage,M4,lone_parent_male_pct,Male lone-parent families (% of families),Count model,1.1562660092586723,0.8943439754137831,1.3362685864242438,0.9065,0.4778628895158847,one standard deviation,2000
+store_damage,M4,north,Northern area (against the rest of Ontario),Equal weight,2.219390265847639,1.410217856147493,3.5044951740580945,1.0,1.0,yes or no,2000
+store_damage,M4,immigrant_pct,Immigrants (% of population),Equal weight,0.7437613662091584,0.5646001051690411,0.847660450905799,1.0,12.149814121758297,one standard deviation,2000
+store_damage,M4,lone_parent_male_pct,Male lone-parent families (% of families),Equal weight,1.1830161309482206,0.9783646499637273,1.3739591514315457,0.9605,0.4778628895158847,one standard deviation,2000
+safety,M1,north,Northern area (against the rest of Ontario),Count model,2.5578651110467066,1.7533924390165319,3.82347023124166,1.0,1.0,yes or no,2000
+safety,M1,north,Northern area (against the rest of Ontario),Equal weight,2.4813482724095097,1.7961759038959193,3.484466848289553,1.0,1.0,yes or no,2000
+safety,M2,north,Northern area (against the rest of Ontario),Count model,2.7399232186547233,1.681696420859302,3.9350047396731322,1.0,1.0,yes or no,2000
+safety,M2,immigrant_pct,Immigrants (% of population),Count model,1.0340916122874004,0.6245754933227576,1.1443448947728043,0.647,12.149814121758297,one standard deviation,2000
+safety,M2,north,Northern area (against the rest of Ontario),Equal weight,2.22509485622688,1.5820930087852232,3.1506700084519186,1.0,1.0,yes or no,2000
+safety,M2,immigrant_pct,Immigrants (% of population),Equal weight,0.885165572741615,0.6114785232439433,1.0315171014887752,0.9335,12.149814121758297,one standard deviation,2000
+safety,M3,north,Northern area (against the rest of Ontario),Count model,2.4091149266050857,1.6698213423621784,3.163758682236478,1.0,1.0,yes or no,2000
+safety,M3,immigrant_pct,Immigrants (% of population),Count model,1.1816442458833485,0.6839140942500193,1.344880535834933,0.853,12.149814121758297,one standard deviation,2000
+safety,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Count model,0.7445088394126634,0.6166566329124575,0.9789166283356073,0.9815,4.067191957624828,one standard deviation,2000
+safety,M3,north,Northern area (against the rest of Ontario),Equal weight,2.155038918047922,1.580805035124477,2.8129017351900303,1.0,1.0,yes or no,2000
+safety,M3,immigrant_pct,Immigrants (% of population),Equal weight,0.9751723931757641,0.6542466869925461,1.1469280248439693,0.6195,12.149814121758297,one standard deviation,2000
+safety,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Equal weight,0.8475401407531686,0.7243160073736584,1.0564996569758185,0.9285,4.067191957624828,one standard deviation,2000
+safety,M4,north,Northern area (against the rest of Ontario),Count model,1.9087736564477464,1.2185780602529195,3.0810539313531415,0.9975,1.0,yes or no,2000
+safety,M4,immigrant_pct,Immigrants (% of population),Count model,1.0733603338208992,0.6185117300153354,1.1606178196163262,0.766,12.149814121758297,one standard deviation,2000
+safety,M4,lone_parent_male_pct,Male lone-parent families (% of families),Count model,1.314209539122908,0.9328223707858935,1.5681753991449945,0.942,0.4778628895158847,one standard deviation,2000
+safety,M4,north,Northern area (against the rest of Ontario),Equal weight,1.8369558059277529,1.2841310891196753,2.8717967632511714,0.999,1.0,yes or no,2000
+safety,M4,immigrant_pct,Immigrants (% of population),Equal weight,0.8928011739425373,0.6056024654819111,1.03647484768618,0.915,12.149814121758297,one standard deviation,2000
+safety,M4,lone_parent_male_pct,Male lone-parent families (% of families),Equal weight,1.1361364027794392,0.8741802902331101,1.3629776769487947,0.8545,0.4778628895158847,one standard deviation,2000
+ycja,M1,north,Northern area (against the rest of Ontario),Count model,5.070780381931477,2.46060291583576,9.58563781494006,1.0,1.0,yes or no,2000
+ycja,M1,north,Northern area (against the rest of Ontario),Equal weight,3.760087349333847,1.8898019553667988,6.954795819320811,1.0,1.0,yes or no,2000
+ycja,M2,north,Northern area (against the rest of Ontario),Count model,1.902793488748522,1.0296226524027223,3.2897089261980064,0.9795,1.0,yes or no,2000
+ycja,M2,immigrant_pct,Immigrants (% of population),Count model,0.5111217038927841,0.40609601641632553,0.6311115920627492,1.0,12.149814121758297,one standard deviation,2000
+ycja,M2,north,Northern area (against the rest of Ontario),Equal weight,2.10354284993622,1.1103750966207764,3.697123933143712,0.988,1.0,yes or no,2000
+ycja,M2,immigrant_pct,Immigrants (% of population),Equal weight,0.5220600871714659,0.4193392582145867,0.6452809167798808,1.0,12.149814121758297,one standard deviation,2000
+ycja,M3,north,Northern area (against the rest of Ontario),Count model,1.8101357821573865,1.0219746149115572,3.203065712150752,0.979,1.0,yes or no,2000
+ycja,M3,immigrant_pct,Immigrants (% of population),Count model,0.5702793755522622,0.4559409423092768,0.7369685699305554,0.9975,12.149814121758297,one standard deviation,2000
+ycja,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Count model,0.827999345994664,0.6763857484874759,1.0057839772414903,0.973,4.067191957624828,one standard deviation,2000
+ycja,M3,north,Northern area (against the rest of Ontario),Equal weight,2.0504275627522595,1.0853008650282046,3.6489948671114556,0.9855,1.0,yes or no,2000
+ycja,M3,immigrant_pct,Immigrants (% of population),Equal weight,0.5640821977260819,0.44801901923763815,0.7260436876188348,0.999,12.149814121758297,one standard deviation,2000
+ycja,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Equal weight,0.8761299801649386,0.7021119288681521,1.099584717458251,0.8715,4.067191957624828,one standard deviation,2000
+ycja,M4,north,Northern area (against the rest of Ontario),Count model,1.4274415397101485,0.7693498387546457,2.98426881772209,0.8685,1.0,yes or no,2000
+ycja,M4,immigrant_pct,Immigrants (% of population),Count model,0.5199040002186229,0.40706820604998384,0.64358935847303,1.0,12.149814121758297,one standard deviation,2000
+ycja,M4,lone_parent_male_pct,Male lone-parent families (% of families),Count model,1.2316093233880527,0.9187213173046214,1.5794927841894715,0.929,0.4778628895158847,one standard deviation,2000
+ycja,M4,north,Northern area (against the rest of Ontario),Equal weight,1.4970088605412277,0.7352055379418171,3.31098985977103,0.8655,1.0,yes or no,2000
+ycja,M4,immigrant_pct,Immigrants (% of population),Equal weight,0.5300780338916709,0.4362728758849036,0.6489762342129499,1.0,12.149814121758297,one standard deviation,2000
+ycja,M4,lone_parent_male_pct,Male lone-parent families (% of families),Equal weight,1.2541847061461748,0.9652959195833993,1.568949285984366,0.9555,0.4778628895158847,one standard deviation,2000
+other,M1,north,Northern area (against the rest of Ontario),Count model,2.7566969297173,2.043524570052305,3.7991122019742334,1.0,1.0,yes or no,2000
+other,M1,north,Northern area (against the rest of Ontario),Equal weight,2.58408021135754,1.9398529618141114,3.476205346994726,1.0,1.0,yes or no,2000
+other,M2,north,Northern area (against the rest of Ontario),Count model,2.39686756658933,1.6820692937302635,3.2603818667945665,1.0,1.0,yes or no,2000
+other,M2,immigrant_pct,Immigrants (% of population),Count model,0.9309243400734113,0.6595721780758651,1.0075397602986345,0.9615,12.149814121758297,one standard deviation,2000
+other,M2,north,Northern area (against the rest of Ontario),Equal weight,2.2340192761254136,1.6836276322416963,2.9873934609175485,1.0,1.0,yes or no,2000
+other,M2,immigrant_pct,Immigrants (% of population),Equal weight,0.8496771660278442,0.6557191825100748,0.9404933109743208,0.9995,12.149814121758297,one standard deviation,2000
+other,M3,north,Northern area (against the rest of Ontario),Count model,2.180913490512682,1.689166382496464,2.672976361128931,1.0,1.0,yes or no,2000
+other,M3,immigrant_pct,Immigrants (% of population),Count model,1.0395969141084325,0.7409880786852675,1.153026207805425,0.646,12.149814121758297,one standard deviation,2000
+other,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Count model,0.7875593599644307,0.6817824388359401,0.9618508154783634,0.9885,4.067191957624828,one standard deviation,2000
+other,M3,north,Northern area (against the rest of Ontario),Equal weight,2.172636970490274,1.6897718927745757,2.7288744720188025,1.0,1.0,yes or no,2000
+other,M3,immigrant_pct,Immigrants (% of population),Equal weight,0.9244453039838706,0.7108364923054079,1.0293838790939605,0.917,12.149814121758297,one standard deviation,2000
+other,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Equal weight,0.865834523440663,0.758558414106375,1.0422395506330602,0.948,4.067191957624828,one standard deviation,2000
+other,M4,north,Northern area (against the rest of Ontario),Count model,1.7945018318776926,1.2975202562594188,2.602754977913556,0.9995,1.0,yes or no,2000
+other,M4,immigrant_pct,Immigrants (% of population),Count model,0.9586209181411965,0.6560235519700754,1.0162998327262076,0.9235,12.149814121758297,one standard deviation,2000
+other,M4,lone_parent_male_pct,Male lone-parent families (% of families),Count model,1.2455952815084188,0.9793928310774909,1.416838980277511,0.9645,0.4778628895158847,one standard deviation,2000
+other,M4,north,Northern area (against the rest of Ontario),Equal weight,1.7782388328408876,1.3147674640763107,2.527873003760867,1.0,1.0,yes or no,2000
+other,M4,immigrant_pct,Immigrants (% of population),Equal weight,0.8584089844119905,0.6378958407453454,0.9394337980381436,1.0,12.149814121758297,one standard deviation,2000
+other,M4,lone_parent_male_pct,Male lone-parent families (% of families),Equal weight,1.164077601859009,0.9781853212617984,1.3284260773186576,0.9605,0.4778628895158847,one standard deviation,2000
+trial,M1,north,Northern area (against the rest of Ontario),Count model,1.0445221330121663,0.24927554129248813,2.12198428854116,0.4825,1.0,yes or no,2000
+trial,M1,north,Northern area (against the rest of Ontario),Equal weight,0.6560202472340643,0.2408318046582463,1.7035877465474067,0.797,1.0,yes or no,2000
+trial,M2,north,Northern area (against the rest of Ontario),Count model,1.2475146116968563,0.2755732402947852,2.721113220713741,0.5845,1.0,yes or no,2000
+trial,M2,immigrant_pct,Immigrants (% of population),Count model,1.0864983887951862,0.9025710078375524,1.3442145532975676,0.7745,12.149814121758297,one standard deviation,2000
+trial,M2,north,Northern area (against the rest of Ontario),Equal weight,0.7404773430519032,0.2607457312894065,2.05660053690369,0.711,1.0,yes or no,2000
+trial,M2,immigrant_pct,Immigrants (% of population),Equal weight,1.1451345870283303,0.9226509116900387,1.4638320392154462,0.9085,12.149814121758297,one standard deviation,2000
+trial,M3,north,Northern area (against the rest of Ontario),Count model,0.9001648808792396,0.2735027538908669,1.7310234303432428,0.695,1.0,yes or no,2000
+trial,M3,immigrant_pct,Immigrants (% of population),Count model,1.2665085499982538,0.8424314413095638,1.675343113110962,0.829,12.149814121758297,one standard deviation,2000
+trial,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Count model,0.71430390512465,0.5686332030768402,1.439369641215013,0.7155,4.067191957624828,one standard deviation,2000
+trial,M3,north,Northern area (against the rest of Ontario),Equal weight,0.7194316235670648,0.25293123705957327,1.9829769385823197,0.748,1.0,yes or no,2000
+trial,M3,immigrant_pct,Immigrants (% of population),Equal weight,1.2495762419528598,0.8809340188119978,1.7002819711817627,0.896,12.149814121758297,one standard deviation,2000
+trial,M3,hs_grad_pct_25_29,"High school graduates, 25 to 29",Equal weight,0.8614900093355236,0.6227659029252884,1.4779953577410954,0.683,4.067191957624828,one standard deviation,2000
+trial,M4,north,Northern area (against the rest of Ontario),Count model,0.7499590538999491,0.17243557194477052,1.6606415417765161,0.8385,1.0,yes or no,2000
+trial,M4,immigrant_pct,Immigrants (% of population),Count model,1.1140723214599804,0.8950900424594803,1.5307024024430473,0.7965,12.149814121758297,one standard deviation,2000
+trial,M4,lone_parent_male_pct,Male lone-parent families (% of families),Count model,1.3397493855078297,0.7899586714616652,2.106515358703973,0.879,0.4778628895158847,one standard deviation,2000
+trial,M4,north,Northern area (against the rest of Ontario),Equal weight,0.4606000972423419,0.13542587960177474,1.2790907481838407,0.924,1.0,yes or no,2000
+trial,M4,immigrant_pct,Immigrants (% of population),Equal weight,1.1697561683472952,0.915903941444262,1.4705451744570799,0.894,12.149814121758297,one standard deviation,2000
+trial,M4,lone_parent_male_pct,Male lone-parent families (% of families),Equal weight,1.3717867364990124,0.9058018634041505,1.9854314609238877,0.936,0.4778628895158847,one standard deviation,2000

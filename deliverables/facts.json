@@ -1,0 +1,1335 @@
+{
+ "scale": {
+  "received": 20524,
+  "completed": 22260,
+  "courts": 54,
+  "health_units": 35,
+  "offence_types": 31,
+  "characteristics": 15,
+  "cases_in_areas": 19635,
+  "ottawa_cases": 889,
+  "trials": 469,
+  "stock_loss_cases": 3348,
+  "store_damage_cases": 1855,
+  "safety_cases": 6022,
+  "ycja_cases": 1940,
+  "ycja_share": 0.09452348470083805,
+  "dashboard_pages": 8
+ },
+ "region": {
+  "stock_loss": {
+   "north_rate": 2.373512399441527,
+   "rest_rate": 1.2047502064891744,
+   "ratio": 1.9701282362576251,
+   "top": [
+    {
+     "unit": "Timiskaming",
+     "rate": 5.071315372424722
+    },
+    {
+     "unit": "Porcupine",
+     "rate": 3.0795072788353863
+    },
+    {
+     "unit": "Thunder Bay",
+     "rate": 2.8124450694322376
+    },
+    {
+     "unit": "Northwestern",
+     "rate": 2.604320804971885
+    }
+   ]
+  },
+  "store_damage": {
+   "north_rate": 2.632803669968752,
+   "rest_rate": 0.602162775044642,
+   "ratio": 4.372245809737352,
+   "top": [
+    {
+     "unit": "Northwestern",
+     "rate": 4.557561408700799
+    },
+    {
+     "unit": "Porcupine",
+     "rate": 4.311310190369541
+    },
+    {
+     "unit": "Timiskaming",
+     "rate": 4.27892234548336
+    },
+    {
+     "unit": "Sudbury",
+     "rate": 2.240970208278408
+    }
+   ]
+  },
+  "safety": {
+   "north_rate": 5.338740775214414,
+   "rest_rate": 2.087186205461506,
+   "ratio": 2.557865111049804,
+   "top": [
+    {
+     "unit": "Northwestern",
+     "rate": 10.41728321988754
+    },
+    {
+     "unit": "Porcupine",
+     "rate": 5.99104143337066
+    },
+    {
+     "unit": "Sudbury",
+     "rate": 5.721065119957817
+    },
+    {
+     "unit": "Thunder Bay",
+     "rate": 4.746001054666901
+    }
+   ]
+  },
+  "all": {
+   "north_rate": 20.723356159829798,
+   "rest_rate": 7.014474413390265,
+   "ratio": 2.9543704828789443,
+   "top": [
+    {
+     "unit": "Northwestern",
+     "rate": 35.86860017756733
+    },
+    {
+     "unit": "Porcupine",
+     "rate": 26.091825307950728
+    },
+    {
+     "unit": "Timiskaming",
+     "rate": 24.722662440570524
+    },
+    {
+     "unit": "Thunder Bay",
+     "rate": 22.39409386535419
+    }
+   ]
+  }
+ },
+ "north_units": 7,
+ "correlations_all": {
+  "immigrant_pct": {
+   "label": "Immigrants (% of population)",
+   "rho": -0.7248529284248992,
+   "lo": -0.864643313519974,
+   "hi": -0.4931596908569149,
+   "q": 0.0007499250074992,
+   "rho_north": -0.5703402927454836,
+   "q_north": 0.005999400059994
+  },
+  "recent_imm_pct_of_pop": {
+   "label": "Recent immigrants (% of population)",
+   "rho": -0.7126333184392694,
+   "lo": -0.832859067885276,
+   "hi": -0.4978920818966671,
+   "q": 0.0007499250074992,
+   "rho_north": -0.5302752545936819,
+   "q_north": 0.0104989501049895
+  },
+  "visible_minority_pct": {
+   "label": "Visible minority (% of population)",
+   "rho": -0.6038106149036172,
+   "lo": -0.7866453287079952,
+   "hi": -0.3325993216846324,
+   "q": 0.001999800019998,
+   "rho_north": -0.3911526075952418,
+   "q_north": 0.0764923507649235
+  },
+  "hs_grad_pct_25_29": {
+   "label": "High school graduates, 25 to 29",
+   "rho": -0.5024528213399906,
+   "lo": -0.7509237293332989,
+   "hi": -0.1608062284215519,
+   "q": 0.0065993400659934,
+   "rho_north": -0.4751615752222924,
+   "q_north": 0.0274972502749725
+  },
+  "employment_rate_25_54": {
+   "label": "Employment rate, 25 to 54",
+   "rho": -0.3951533867034154,
+   "lo": -0.6546301790244532,
+   "hi": -0.0510705930754529,
+   "q": 0.0432813861470995,
+   "rho_north": -0.1543120536831785,
+   "q_north": 0.5532946705329467
+  },
+  "lone_parent_male_pct": {
+   "label": "Male lone-parent families (% of families)",
+   "rho": 0.5096045207149547,
+   "lo": 0.1670082352313468,
+   "hi": 0.7705540982231415,
+   "q": 0.0048745125487451,
+   "rho_north": 0.1647616276219172,
+   "q_north": 0.5532946705329467
+  },
+  "avg_income_2010": {
+   "label": "Average income, 15 and over",
+   "rho": -0.2831932773109244,
+   "lo": -0.5721198480798988,
+   "hi": 0.049118255347176,
+   "q": 0.1688831116888311,
+   "rho_north": -0.2008384671607403,
+   "q_north": 0.4636411358864113
+  },
+  "low_income_family_pct": {
+   "label": "Families in low income",
+   "rho": -0.2163222549508964,
+   "lo": -0.5136867917418417,
+   "hi": 0.173952111222105,
+   "q": 0.2685981401859814,
+   "rho_north": -0.267628734269245,
+   "q_north": 0.2515462739440341
+  },
+  "unemployment_rate": {
+   "label": "Unemployment rate",
+   "rho": 0.3131484146501101,
+   "lo": -0.0562981219634832,
+   "hi": 0.6115063328742173,
+   "q": 0.1201754824517548,
+   "rho_north": -0.0287528644683167,
+   "q_north": 0.9244432699587184
+  }
+ },
+ "correlations_summary": {
+  "reliable": 7,
+  "hold_after_gap": 3,
+  "rho_ycja_vs_other_rates": 0.6585434173669467,
+  "north_vs_immigrant_rho": -0.5588826852404959
+ },
+ "correlations_by_outcome": {
+  "stock_loss": {
+   "reliable": 5,
+   "hold_after_gap": 0
+  },
+  "store_damage": {
+   "reliable": 6,
+   "hold_after_gap": 5
+  },
+  "safety": {
+   "reliable": 6,
+   "hold_after_gap": 0
+  },
+  "all": {
+   "reliable": 7,
+   "hold_after_gap": 3
+  }
+ },
+ "models": {
+  "stock_loss": {
+   "north_alone": {
+    "ratio": 1.9701282362535424,
+    "lo": 1.5154444288832871,
+    "hi": 2.643302892628152,
+    "unit": 1.0
+   },
+   "north_held": {
+    "ratio": 1.6132999411525852,
+    "lo": 1.2296615629123369,
+    "hi": 2.2508052020666725,
+    "unit": 1.0
+   },
+   "immigrant": {
+    "ratio": 0.9888667389776,
+    "lo": 0.7470100097825826,
+    "hi": 1.1160031293008128,
+    "unit": 12.149814121758295
+   },
+   "immigrant_equal": {
+    "ratio": 0.9368084458653556,
+    "lo": 0.7636259677721028,
+    "hi": 1.0737137573885185,
+    "unit": 12.149814121758295
+   },
+   "hs": {
+    "ratio": 0.8673534477529934,
+    "lo": 0.7314018115373897,
+    "hi": 1.0469869052329228,
+    "unit": 4.067191957624828
+   },
+   "hs_equal": {
+    "ratio": 0.9168645992138974,
+    "lo": 0.7626521517598994,
+    "hi": 1.0738051973670624,
+    "unit": 4.067191957624828
+   },
+   "immigrant_verdict": "none",
+   "hs_verdict": "none",
+   "gap_absorbed": 0.29467232434526547
+  },
+  "store_damage": {
+   "north_alone": {
+    "ratio": 4.372245809714954,
+    "lo": 2.887755673274994,
+    "hi": 6.687532987695219,
+    "unit": 1.0
+   },
+   "north_held": {
+    "ratio": 2.5264841778079123,
+    "lo": 1.8862977562233831,
+    "hi": 3.4911310508096323,
+    "unit": 1.0
+   },
+   "immigrant": {
+    "ratio": 0.8537878731151283,
+    "lo": 0.6471048683919964,
+    "hi": 0.9723659103157112,
+    "unit": 12.149814121758295
+   },
+   "immigrant_equal": {
+    "ratio": 0.765689215812562,
+    "lo": 0.5659776229841935,
+    "hi": 0.8882059329252248,
+    "unit": 12.149814121758295
+   },
+   "hs": {
+    "ratio": 0.8042696255643811,
+    "lo": 0.704877942543522,
+    "hi": 0.9846538872829144,
+    "unit": 4.067191957624828
+   },
+   "hs_equal": {
+    "ratio": 0.9333714649497076,
+    "lo": 0.7697536099813851,
+    "hi": 1.234587335515333,
+    "unit": 4.067191957624828
+   },
+   "immigrant_verdict": "holds",
+   "hs_verdict": "partial",
+   "gap_absorbed": 0.37175946369350443
+  },
+  "safety": {
+   "north_alone": {
+    "ratio": 2.5578651110467066,
+    "lo": 1.753392439016532,
+    "hi": 3.82347023124166,
+    "unit": 1.0
+   },
+   "north_held": {
+    "ratio": 2.4091149266050857,
+    "lo": 1.6698213423621784,
+    "hi": 3.163758682236478,
+    "unit": 1.0
+   },
+   "immigrant": {
+    "ratio": 1.1816442458833485,
+    "lo": 0.6839140942500193,
+    "hi": 1.344880535834933,
+    "unit": 12.149814121758295
+   },
+   "immigrant_equal": {
+    "ratio": 0.975172393175764,
+    "lo": 0.6542466869925461,
+    "hi": 1.1469280248439693,
+    "unit": 12.149814121758295
+   },
+   "hs": {
+    "ratio": 0.7445088394126634,
+    "lo": 0.6166566329124575,
+    "hi": 0.9789166283356072,
+    "unit": 4.067191957624828
+   },
+   "hs_equal": {
+    "ratio": 0.8475401407531686,
+    "lo": 0.7243160073736584,
+    "hi": 1.0564996569758185,
+    "unit": 4.067191957624828
+   },
+   "immigrant_verdict": "none",
+   "hs_verdict": "partial",
+   "gap_absorbed": 0.06379393555254143
+  },
+  "all": {
+   "north_alone": {
+    "ratio": 2.9543704828780752,
+    "lo": 2.1552529366473383,
+    "hi": 4.066182868889511,
+    "unit": 1.0
+   },
+   "north_held": {
+    "ratio": 2.1669228709393398,
+    "lo": 1.6559136853715242,
+    "hi": 2.6767776717100698,
+    "unit": 1.0
+   },
+   "immigrant": {
+    "ratio": 0.9986573471472224,
+    "lo": 0.7277270708735393,
+    "hi": 1.1044483609344735,
+    "unit": 12.149814121758295
+   },
+   "immigrant_equal": {
+    "ratio": 0.8943130421123356,
+    "lo": 0.6965726828063721,
+    "hi": 0.998436230035644,
+    "unit": 12.149814121758295
+   },
+   "hs": {
+    "ratio": 0.7872671225807003,
+    "lo": 0.6840781789835714,
+    "hi": 0.950727702574538,
+    "unit": 4.067191957624828
+   },
+   "hs_equal": {
+    "ratio": 0.8605302244539318,
+    "lo": 0.7554061056469145,
+    "hi": 1.0204156967989868,
+    "unit": 4.067191957624828
+   },
+   "immigrant_verdict": "none",
+   "hs_verdict": "partial",
+   "gap_absorbed": 0.28614565361671873
+  },
+  "ycja": {
+   "north_alone": {
+    "ratio": 5.070780381931477,
+    "lo": 2.46060291583576,
+    "hi": 9.58563781494006,
+    "unit": 1.0
+   },
+   "north_held": {
+    "ratio": 1.8101357821573865,
+    "lo": 1.0219746149115572,
+    "hi": 3.203065712150752,
+    "unit": 1.0
+   },
+   "immigrant": {
+    "ratio": 0.5702793755522622,
+    "lo": 0.4559409423092768,
+    "hi": 0.7369685699305554,
+    "unit": 12.149814121758295
+   },
+   "immigrant_equal": {
+    "ratio": 0.5640821977260819,
+    "lo": 0.4480190192376381,
+    "hi": 0.7260436876188348,
+    "unit": 12.149814121758295
+   },
+   "hs": {
+    "ratio": 0.827999345994664,
+    "lo": 0.6763857484874759,
+    "hi": 1.0057839772414905,
+    "unit": 4.067191957624828
+   },
+   "hs_equal": {
+    "ratio": 0.8761299801649386,
+    "lo": 0.7021119288681521,
+    "hi": 1.099584717458251,
+    "unit": 4.067191957624828
+   },
+   "immigrant_verdict": "holds",
+   "hs_verdict": "none",
+   "gap_absorbed": 0.6344910455989372
+  },
+  "other": {
+   "north_alone": {
+    "ratio": 2.7566969297173,
+    "lo": 2.043524570052305,
+    "hi": 3.7991122019742334,
+    "unit": 1.0
+   },
+   "north_held": {
+    "ratio": 2.180913490512682,
+    "lo": 1.689166382496464,
+    "hi": 2.672976361128931,
+    "unit": 1.0
+   },
+   "immigrant": {
+    "ratio": 1.0395969141084325,
+    "lo": 0.7409880786852675,
+    "hi": 1.153026207805425,
+    "unit": 12.149814121758295
+   },
+   "immigrant_equal": {
+    "ratio": 0.9244453039838706,
+    "lo": 0.7108364923054079,
+    "hi": 1.0293838790939605,
+    "unit": 12.149814121758295
+   },
+   "hs": {
+    "ratio": 0.7875593599644307,
+    "lo": 0.6817824388359401,
+    "hi": 0.9618508154783634,
+    "unit": 4.067191957624828
+   },
+   "hs_equal": {
+    "ratio": 0.865834523440663,
+    "lo": 0.758558414106375,
+    "hi": 1.0422395506330602,
+    "unit": 4.067191957624828
+   },
+   "immigrant_verdict": "none",
+   "hs_verdict": "partial",
+   "gap_absorbed": 0.23104704798929343
+  }
+ },
+ "ml": {
+  "male_lone_parent_picked_min": 0.4,
+  "male_lone_parent_picked_max": 0.584,
+  "male_lone_parent_positive_everywhere": true,
+  "better_for": 4,
+  "outcomes": 6
+ },
+ "youth_act": {
+  "share": 0.09452348470083805,
+  "differ_reliably": [
+   {
+    "label": "Employment rate, 25 to 54",
+    "rho_ycja": -0.1173833881805962,
+    "rho_other": -0.4800392258889062
+   },
+   {
+    "label": "Unemployment rate",
+    "rho_ycja": 0.0243902525287014,
+    "rho_other": 0.4126718588764209
+   },
+   {
+    "label": "Long-term unemployment rate",
+    "rho_ycja": -0.1260870805331782,
+    "rho_other": 0.341655314993128
+   }
+  ],
+  "differ_after_gap": 0,
+  "agree": 5,
+  "rate_correlation": 0.6585434173669467,
+  "immigrant_ycja": -0.6225833811210382,
+  "immigrant_other": -0.6887083486928497
+ },
+ "trial": {
+  "overall": 0.02010849233071455,
+  "trials": 430,
+  "disposed": 21384,
+  "chi_square": 164.96653809550486,
+  "chi_df": 34,
+  "rho_mix": 0.17676307908044098,
+  "rate": {
+   "Theft": 0.0046860356138706,
+   "Fraud": 0.0102564102564102,
+   "Possess Stolen Property": 0.0049875311720698,
+   "Break and Enter": 0.0267857142857142,
+   "Mischief": 0.0028517110266159,
+   "Robbery": 0.0504518072289156,
+   "Major Assault": 0.0557006092254134,
+   "Sexual Assault": 0.1423728813559322,
+   "Other Sexual Offences": 0.1612903225806451,
+   "Homicide": 0.24,
+   "Common Assault": 0.0199755401549123
+  },
+  "high_areas": [
+   {
+    "unit": "Northwestern",
+    "trials": 43,
+    "expected": 16.439442747859054
+   },
+   {
+    "unit": "Peel",
+    "trials": 90,
+    "expected": 51.21692286115022
+   },
+   {
+    "unit": "Windsor-Essex",
+    "trials": 21,
+    "expected": 8.259055592403755
+   },
+   {
+    "unit": "Eastern Ontario",
+    "trials": 19,
+    "expected": 8.605105819585122
+   }
+  ],
+  "areas_five_or_fewer": 20,
+  "smallest_q": 0.9011371590113716
+ },
+ "journey": {
+  "Stock loss": {
+   "disposed": 3688,
+   "days": 118.54491180461328,
+   "appearances": 4.535305291723202,
+   "withdrawn": 0.6071041214750542,
+   "guilty": 0.3538503253796095,
+   "trial": 0.0056941431670282,
+   "trial_date": 119,
+   "trial_date_trial": 0.17647058823529413,
+   "trial_date_guilty": 0.453781512605042,
+   "trial_date_withdrawn": 0.3697478991596639,
+   "trial_date_other": 0.0,
+   "collapse": 0.8235294117647058
+  },
+  "Store damage and break-ins": {
+   "disposed": 2214,
+   "days": 141.76829268292684,
+   "appearances": 5.551219512195122,
+   "withdrawn": 0.533423667570009,
+   "guilty": 0.4254742547425474,
+   "trial": 0.0158084914182475,
+   "trial_date": 116,
+   "trial_date_trial": 0.3017241379310345,
+   "trial_date_guilty": 0.23275862068965517,
+   "trial_date_withdrawn": 0.46551724137931033,
+   "trial_date_other": 0.0,
+   "collapse": 0.6982758620689655
+  },
+  "Staff and customer safety": {
+   "disposed": 6431,
+   "days": 170.61431906614786,
+   "appearances": 7.508560311284047,
+   "withdrawn": 0.51904835950863,
+   "guilty": 0.430881666925828,
+   "trial": 0.0374747317679987,
+   "trial_date": 948,
+   "trial_date_trial": 0.2542194092827004,
+   "trial_date_guilty": 0.35232067510548526,
+   "trial_date_withdrawn": 0.3924050632911392,
+   "trial_date_other": 0.0010548523206751054,
+   "collapse": 0.7457805907172996
+  },
+  "Other offences": {
+   "disposed": 9927,
+   "days": 109.35329764670236,
+   "appearances": 5.538258761741239,
+   "withdrawn": 0.4606628387226755,
+   "guilty": 0.4765790268963433,
+   "trial": 0.0173264833282965,
+   "trial_date": 619,
+   "trial_date_trial": 0.2778675282714055,
+   "trial_date_guilty": 0.3408723747980614,
+   "trial_date_withdrawn": 0.36995153473344106,
+   "trial_date_other": 0.011308562197092083,
+   "collapse": 0.7221324717285945
+  },
+  "All offences": {
+   "disposed": 22260,
+   "days": 131.8162879640045,
+   "appearances": 5.942848143982002,
+   "withdrawn": 0.5090296495956873,
+   "guilty": 0.4379604672057502,
+   "trial": 0.0210691823899371,
+   "trial_date": 1802,
+   "trial_date_trial": 0.2602663706992231,
+   "trial_date_guilty": 0.34739178690344064,
+   "trial_date_withdrawn": 0.3879023307436182,
+   "trial_date_other": 0.004439511653718091,
+   "collapse": 0.7397336293007769
+  }
+ },
+ "journey_stock_regions": {
+  "low": {
+   "region": "Northwest",
+   "share": 0.368,
+   "n": 125
+  },
+  "high": {
+   "region": "Toronto",
+   "share": 0.887434554973822,
+   "n": 764
+  }
+ },
+ "journey_stock_days": {
+  "fast": {
+   "region": "West",
+   "days": 86.26996805111821
+  },
+  "slow": {
+   "region": "East",
+   "days": 142.2549504950495
+  }
+ },
+ "journey_types_days": {
+  "Theft": 114.70924519874944,
+  "Fraud": 125.60663507109004,
+  "Possess Stolen Property": 124.29230769230767,
+  "Break and Enter": 148.7931338028169,
+  "Mischief": 134.36549165120593,
+  "Robbery": 203.40267983074756,
+  "Sexual Assault": 271.3377483443709,
+  "Homicide": 380.08
+ },
+ "courts": {
+  "wd_high": [
+   {
+    "court": "Newmarket",
+    "ratio": 1.5485274971544083
+   },
+   {
+    "court": "Toronto",
+    "ratio": 1.4159130891917415
+   },
+   {
+    "court": "Brampton",
+    "ratio": 1.280341100321874
+   }
+  ],
+  "wd_low": [
+   {
+    "court": "Peterborough",
+    "ratio": 0.3733319442893488
+   },
+   {
+    "court": "Cobourg",
+    "ratio": 0.4290594212110365
+   },
+   {
+    "court": "Owen Sound",
+    "ratio": 0.4668639864127253
+   },
+   {
+    "court": "Cornwall",
+    "ratio": 0.4798762848593326
+   },
+   {
+    "court": "Sarnia",
+    "ratio": 0.4930758169625877
+   },
+   {
+    "court": "Barrie",
+    "ratio": 0.5905106427443425
+   },
+   {
+    "court": "Timmins",
+    "ratio": 0.59980730531544
+   },
+   {
+    "court": "Woodstock",
+    "ratio": 0.6258339597026671
+   },
+   {
+    "court": "Chatham",
+    "ratio": 0.6296444290843428
+   },
+   {
+    "court": "Lindsay",
+    "ratio": 0.6584305289726142
+   },
+   {
+    "court": "Guelph",
+    "ratio": 0.6973027176800218
+   },
+   {
+    "court": "Kitchener",
+    "ratio": 0.7250262986221879
+   },
+   {
+    "court": "Thunder Bay",
+    "ratio": 0.734340556909574
+   }
+  ],
+  "gp_high": [
+   {
+    "court": "Cobourg",
+    "ratio": 1.6618562701217785
+   },
+   {
+    "court": "Owen Sound",
+    "ratio": 1.6250207584286802
+   },
+   {
+    "court": "Sarnia",
+    "ratio": 1.5513522750738302
+   },
+   {
+    "court": "Woodstock",
+    "ratio": 1.4715488583976817
+   },
+   {
+    "court": "Cornwall",
+    "ratio": 1.4626146992812707
+   },
+   {
+    "court": "Timmins",
+    "ratio": 1.4436589034393057
+   },
+   {
+    "court": "Peterborough",
+    "ratio": 1.4268553907995811
+   },
+   {
+    "court": "Chatham",
+    "ratio": 1.420765058217939
+   },
+   {
+    "court": "Guelph",
+    "ratio": 1.382818115909857
+   },
+   {
+    "court": "Sault Ste. Marie",
+    "ratio": 1.3745228888481664
+   },
+   {
+    "court": "Kitchener",
+    "ratio": 1.3700728396116617
+   },
+   {
+    "court": "Milton",
+    "ratio": 1.3501520003833172
+   },
+   {
+    "court": "Thunder Bay",
+    "ratio": 1.3010203529005784
+   },
+   {
+    "court": "St. Catharines",
+    "ratio": 1.2787775725253123
+   },
+   {
+    "court": "Sudbury",
+    "ratio": 1.2287818541945454
+   },
+   {
+    "court": "Brant",
+    "ratio": 1.2234097706547444
+   }
+  ],
+  "slow": [
+   {
+    "court": "Pembroke",
+    "ratio": 2.57088113267103,
+    "days": 332.48809523809524
+   },
+   {
+    "court": "Haldimand",
+    "ratio": 1.5763517085588874,
+    "days": 196.4188034188034
+   },
+   {
+    "court": "Welland",
+    "ratio": 1.3126342973815976,
+    "days": 171.624
+   },
+   {
+    "court": "St. Catharines",
+    "ratio": 1.270093909446599,
+    "days": 172.50666666666666
+   },
+   {
+    "court": "Windsor",
+    "ratio": 1.2675032565401834,
+    "days": 160.55357142857142
+   }
+  ],
+  "fast": 20,
+  "collapse_flagged": 0,
+  "spread": {
+   "withdrawn": 14.582991930901802,
+   "withdrawn_model": 11.841229736257503,
+   "guilty": 12.586529419750402,
+   "collapse": 0.6610492536049801
+  },
+  "little_ratio": 0.9563750069315965,
+  "little_corr": 0.9951714705689911,
+  "top12_share": 0.6804062126642771,
+  "top12": [
+   {
+    "court": "Toronto",
+    "region": "Toronto",
+    "stock": 653,
+    "days": 1.1175076271777358,
+    "wd": 1.4159130891917415,
+    "gp": 0.4327112837283457,
+    "collapse": 1.0764405755739026,
+    "stands": "Withdrawals above expected; Guilty pleas below expected"
+   },
+   {
+    "court": "Brampton",
+    "region": "Central West",
+    "stock": 318,
+    "days": 1.112237376994582,
+    "wd": 1.280341100321874,
+    "gp": 0.641366896266582,
+    "collapse": 0.9376181265163148,
+    "stands": "Withdrawals above expected; Guilty pleas below expected"
+   },
+   {
+    "court": "Durham",
+    "region": "Central East",
+    "stock": 234,
+    "days": 0.8006344656021045,
+    "wd": 0.8847209820109071,
+    "gp": 1.0456634346242273,
+    "collapse": 0.8198000950085987,
+    "stands": "Nothing stands out"
+   },
+   {
+    "court": "Newmarket",
+    "region": "Central East",
+    "stock": 181,
+    "days": 1.11376717368917,
+    "wd": 1.5485274971544083,
+    "gp": 0.3267088002803961,
+    "collapse": 0.7539399375949274,
+    "stands": "Withdrawals above expected; Guilty pleas below expected"
+   },
+   {
+    "court": "Kitchener",
+    "region": "West",
+    "stock": 169,
+    "days": 0.7532132824537758,
+    "wd": 0.7250262986221879,
+    "gp": 1.3700728396116617,
+    "collapse": 0.9879299428112828,
+    "stands": "Withdrawals below expected; Guilty pleas above expected; Faster than expected"
+   },
+   {
+    "court": "Ottawa",
+    "region": "East",
+    "stock": 154,
+    "days": 1.027823938484232,
+    "wd": 0.8491537293459865,
+    "gp": 1.1035230968632044,
+    "collapse": 0.8622885140173654,
+    "stands": "Nothing stands out"
+   },
+   {
+    "court": "Barrie",
+    "region": "Central East",
+    "stock": 144,
+    "days": 1.065923482788898,
+    "wd": 0.5905106427443425,
+    "gp": 0.9902724340596298,
+    "collapse": 0.972830229837294,
+    "stands": "Withdrawals below expected"
+   },
+   {
+    "court": "London",
+    "region": "West",
+    "stock": 108,
+    "days": 0.9744537560857776,
+    "wd": 0.9335722963463812,
+    "gp": 1.1055790895988535,
+    "collapse": 1.0350528705107762,
+    "stands": "Nothing stands out"
+   },
+   {
+    "court": "Milton",
+    "region": "Central West",
+    "stock": 89,
+    "days": 1.2245862681977089,
+    "wd": 0.7726373278187426,
+    "gp": 1.3501520003833172,
+    "collapse": 1.0845681486408167,
+    "stands": "Guilty pleas above expected"
+   },
+   {
+    "court": "Thunder Bay",
+    "region": "Northwest",
+    "stock": 80,
+    "days": 1.0017841133768206,
+    "wd": 0.734340556909574,
+    "gp": 1.3010203529005784,
+    "collapse": 1.1599380810794848,
+    "stands": "Withdrawals below expected; Guilty pleas above expected"
+   },
+   {
+    "court": "Hamilton",
+    "region": "Central West",
+    "stock": 80,
+    "days": 1.2182960333126394,
+    "wd": 0.991215180181668,
+    "gp": 1.0606201313412826,
+    "collapse": 1.2035305495960062,
+    "stands": "Nothing stands out"
+   },
+   {
+    "court": "Sudbury",
+    "region": "Northeast",
+    "stock": 68,
+    "days": 0.6177910718065412,
+    "wd": 0.8739727839640056,
+    "gp": 1.2287818541945454,
+    "collapse": 1.147832652260805,
+    "stands": "Guilty pleas above expected; Faster than expected"
+   }
+  ],
+  "models": {
+   "days": {
+    "north": {
+     "Main result": {
+      "ratio": 0.8487441867311726,
+      "lo": 0.6996617800510314,
+      "hi": 1.034529332492937
+     },
+     "Check: equal weight": {
+      "ratio": 0.8959575560878964,
+      "lo": 0.7568260911131226,
+      "hi": 1.0866436452452968
+     }
+    },
+    "log2_size": {
+     "Main result": {
+      "ratio": 1.03212473140613,
+      "lo": 0.9629329557692304,
+      "hi": 1.0859668094550152
+     },
+     "Check: equal weight": {
+      "ratio": 1.0094606924088063,
+      "lo": 0.951970337921246,
+      "hi": 1.0677288234193532
+     }
+    }
+   },
+   "withdrawn": {
+    "north": {
+     "Main result": {
+      "ratio": 0.9998408668002478,
+      "lo": 0.8562917261446861,
+      "hi": 1.2116446598385169
+     },
+     "Check: equal weight": {
+      "ratio": 1.084890333799467,
+      "lo": 0.9443413055049048,
+      "hi": 1.2593885724956717
+     }
+    },
+    "log2_size": {
+     "Main result": {
+      "ratio": 1.1161516412483303,
+      "lo": 0.9771315625304812,
+      "hi": 1.1826421774157252
+     },
+     "Check: equal weight": {
+      "ratio": 0.996497306981882,
+      "lo": 0.9291696667463164,
+      "hi": 1.0591086947240724
+     }
+    }
+   },
+   "guilty": {
+    "north": {
+     "Main result": {
+      "ratio": 1.052242859181426,
+      "lo": 0.8828447774007463,
+      "hi": 1.194505274078691
+     },
+     "Check: equal weight": {
+      "ratio": 0.9943217690470788,
+      "lo": 0.8644525480126126,
+      "hi": 1.1278382673311929
+     }
+    },
+    "log2_size": {
+     "Main result": {
+      "ratio": 0.9014847618719444,
+      "lo": 0.8468825475520069,
+      "hi": 0.9953822142676608
+     },
+     "Check: equal weight": {
+      "ratio": 0.9738874144231352,
+      "lo": 0.9043406652027096,
+      "hi": 1.0491361361603722
+     }
+    }
+   },
+   "collapse": {
+    "north": {
+     "Main result": {
+      "ratio": 1.0126175284315504,
+      "lo": 0.8699169066136578,
+      "hi": 1.1978574375877105
+     },
+     "Check: equal weight": {
+      "ratio": 0.9746785788821712,
+      "lo": 0.756039139224233,
+      "hi": 1.2255913600820545
+     }
+    },
+    "log2_size": {
+     "Main result": {
+      "ratio": 0.9680998407117408,
+      "lo": 0.9247842084471354,
+      "hi": 1.0025810439975202
+     },
+     "Check: equal weight": {
+      "ratio": 0.9991539118281414,
+      "lo": 0.9341978867023474,
+      "hi": 1.0841275728862023
+     }
+    }
+   }
+  }
+ },
+ "communities": {
+  "reliable": 8,
+  "hold_without": 0,
+  "top": [
+   {
+    "label": "Families in low income",
+    "rho": 0.5066199960508041,
+    "rho_no": 0.3601357305156921,
+    "q": 0.0337466253374662,
+    "q_no": 0.164983501649835
+   },
+   {
+    "label": "Female lone-parent families (% of families)",
+    "rho": 0.4574954054077266,
+    "rho_no": 0.4612987301701105,
+    "q": 0.0337466253374662,
+    "q_no": 0.05999400059994
+   },
+   {
+    "label": "Lone-parent families (% of families)",
+    "rho": 0.4338565704016715,
+    "rho_no": 0.464007431680366,
+    "q": 0.0337466253374662,
+    "q_no": 0.05999400059994
+   },
+   {
+    "label": "Recent arrivals (% of immigrants)",
+    "rho": 0.4234272477200644,
+    "rho_no": 0.2648084024443178,
+    "q": 0.0337466253374662,
+    "q_no": 0.407959204079592
+   },
+   {
+    "label": "Immigrants (% of population)",
+    "rho": 0.4172037148916407,
+    "rho_no": 0.2387238884379995,
+    "q": 0.0337466253374662,
+    "q_no": 0.407959204079592
+   },
+   {
+    "label": "Post-secondary graduates, 25 to 54",
+    "rho": 0.4135612378643799,
+    "rho_no": 0.253392022904236,
+    "q": 0.0337466253374662,
+    "q_no": 0.407959204079592
+   }
+  ]
+ },
+ "immigrant_median": {
+  "north": 5.3,
+  "rest": 10.95
+ },
+ "checks": {
+  "checks": {
+   "total": 23,
+   "passed": 23
+  },
+  "step2_checks": {
+   "total": 8,
+   "passed": 8
+  },
+  "step3_checks": {
+   "total": 9,
+   "passed": 9
+  },
+  "step4_checks": {
+   "total": 14,
+   "passed": 14
+  },
+  "all_total": 54,
+  "all_passed": 54
+ },
+ "ottawa": {
+  "missing_population": 883376,
+  "census_population": 883391,
+  "leeds_supplied": 35.1,
+  "leeds_corrected": 10.553164355172964,
+  "strong_flipped": 0,
+  "drivers_tested": 15,
+  "cases": 889
+ },
+ "quality_log": [
+  {
+   "priority": "High",
+   "sheet": "Criminal_Offences",
+   "issue": "Ottawa court (889 cases) is assigned to Leeds, Grenville and Lanark. Ottawa's own health unit is not in the demographics sheet.",
+   "extent": "31 rows",
+   "treatment": "Exclude Ottawa from driver analysis and keep it in provincial totals. To include it, add its 2011 demographics (see the dashboard's Data notes page)."
+  },
+  {
+   "priority": "High",
+   "sheet": "Criminal_Offences",
+   "issue": "Perth and Simcoe courts appear matched on name to the wrong health units.",
+   "extent": "62 rows",
+   "treatment": "Reassign as shown on the Court mapping sheet. The court service lists Perth in its East region and Simcoe in Central West, which supports the change."
+  },
+  {
+   "priority": "High",
+   "sheet": "Both",
+   "issue": "The file covers youth court cases only, but does not say so. Its layout and court figures follow the Ontario Court of Justice report 'Offence Based Statistics, Youth Criminal Cases'.",
+   "extent": "All rows",
+   "treatment": "Describe results as youth court cases, never as all crime or adult crime."
+  },
+  {
+   "priority": "High",
+   "sheet": "Both",
+   "issue": "Counts follow population size (correlation of 0.93 between cases and population).",
+   "extent": "All counts",
+   "treatment": "Compare rates, not counts. Proposed base: people aged 17 and under in economic families."
+  },
+  {
+   "priority": "Medium",
+   "sheet": "Criminal_Offences",
+   "issue": "Trials are rare: 469 of 22,260 completed cases (2.1%).",
+   "extent": "All rows",
+   "treatment": "Pool cases before calculating rates. Show uncertainty ranges."
+  },
+  {
+   "priority": "Medium",
+   "sheet": "Criminal_Offences",
+   "issue": "Percentages are text for 42 courts and decimals for 12.",
+   "extent": "1,674 rows, 2 columns",
+   "treatment": "Recalculate both columns from the counts."
+  },
+  {
+   "priority": "Medium",
+   "sheet": "Criminal_Offences",
+   "issue": "Health unit names have 68 spellings for 35 units.",
+   "extent": "100 rows without brackets",
+   "treatment": "Remove the code and spaces, then join on the name. All 35 units match."
+  },
+  {
+   "priority": "Medium",
+   "sheet": "Criminal_Offences",
+   "issue": "One offence group has two names.",
+   "extent": "70 + 200 rows",
+   "treatment": "Merge into 'Administration of Justice'."
+  },
+  {
+   "priority": "Low",
+   "sheet": "Criminal_Offences",
+   "issue": "Cases received is -1.",
+   "extent": "4 rows (IDs 52, 500, 811, 835)",
+   "treatment": "Keep. The court service nets out transfers between courts, so small negatives are valid."
+  },
+  {
+   "priority": "Low",
+   "sheet": "Criminal_Offences",
+   "issue": "Average days and appearances are blank although cases were completed.",
+   "extent": "28 rows",
+   "treatment": "Leave blank. Exclude from duration averages."
+  },
+  {
+   "priority": "Low",
+   "sheet": "Demographics",
+   "issue": "Census families is blank for Oxford.",
+   "extent": "1 cell",
+   "treatment": "Estimate from the lone-parent count and percentage (about 30,900)."
+  },
+  {
+   "priority": "Low",
+   "sheet": "Demographics",
+   "issue": "Niagara has the same postal code as Brant.",
+   "extent": "1 cell",
+   "treatment": "Do not use postal code to place Niagara on a map."
+  },
+  {
+   "priority": "Low",
+   "sheet": "Demographics",
+   "issue": "Immigrant and visible minority percentages use private-household population, not total population.",
+   "extent": "3 columns",
+   "treatment": "Use the percentages as given. Describe the base correctly."
+  },
+  {
+   "priority": "Low",
+   "sheet": "Both",
+   "issue": "No date is given for the court data. It is closest to the published 2013 report (48% of cells identical), and pending cases match cases received times average days over 365, so it is probably a 12-month period overlapping 2013. Demographics refer to 2010 and 2011.",
+   "extent": "All rows",
+   "treatment": "State as a limitation. No trend analysis is possible."
+  }
+ ],
+ "images": {
+  "courts_communities": {
+   "file": "courts_communities.png",
+   "w": 1416,
+   "h": 852
+  },
+  "courts_models": {
+   "file": "courts_models.png",
+   "w": 1416,
+   "h": 382
+  },
+  "courts_withdrawn": {
+   "file": "courts_withdrawn.png",
+   "w": 1416,
+   "h": 2114
+  },
+  "courts_withdrawn_short": {
+   "file": "courts_withdrawn_short.png",
+   "w": 1416,
+   "h": 1160
+  },
+  "dashboard_courts": {
+   "file": "dashboard_courts.png",
+   "w": 2560,
+   "h": 1640
+  },
+  "dashboard_models": {
+   "file": "dashboard_models.png",
+   "w": 2560,
+   "h": 1640
+  },
+  "dashboard_overview": {
+   "file": "dashboard_overview.png",
+   "w": 2560,
+   "h": 1640
+  },
+  "drivers_all": {
+   "file": "drivers_all.png",
+   "w": 1416,
+   "h": 852
+  },
+  "drivers_store_damage": {
+   "file": "drivers_store_damage.png",
+   "w": 1416,
+   "h": 852
+  },
+  "journey_days": {
+   "file": "journey_days.png",
+   "w": 1416,
+   "h": 1274
+  },
+  "journey_regions": {
+   "file": "journey_regions.png",
+   "w": 1416,
+   "h": 698
+  },
+  "journey_trialdate": {
+   "file": "journey_trialdate.png",
+   "w": 1416,
+   "h": 482
+  },
+  "models_forest_store_damage": {
+   "file": "models_forest_store_damage.png",
+   "w": 1416,
+   "h": 502
+  },
+  "models_region_store_damage": {
+   "file": "models_region_store_damage.png",
+   "w": 1416,
+   "h": 642
+  },
+  "ottawa_check": {
+   "file": "ottawa_check.png",
+   "w": 1416,
+   "h": 802
+  },
+  "retail_stock_loss": {
+   "file": "retail_stock_loss.png",
+   "w": 1416,
+   "h": 1612
+  },
+  "retail_store_damage": {
+   "file": "retail_store_damage.png",
+   "w": 1416,
+   "h": 1612
+  },
+  "trial_areas": {
+   "file": "trial_areas.png",
+   "w": 1416,
+   "h": 842
+  },
+  "trial_offence": {
+   "file": "trial_offence.png",
+   "w": 1416,
+   "h": 1274
+  },
+  "youth_act": {
+   "file": "youth_act.png",
+   "w": 1416,
+   "h": 852
+  }
+ }
+}

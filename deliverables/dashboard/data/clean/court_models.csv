@@ -1,0 +1,17 @@
+outcome,estimator,term,label,ratio,ci_low,ci_high,share_same_sign,unit
+days,Main result,north,Northern court region,0.8487441867311726,0.6996617800510314,1.034529332492937,0.9495,yes or no
+days,Main result,log2_size,"Cases received, per doubling",1.03212473140613,0.9629329557692303,1.0859668094550152,0.838,each doubling
+days,Check: equal weight,north,Northern court region,0.8959575560878964,0.7568260911131226,1.0866436452452968,0.893,yes or no
+days,Check: equal weight,log2_size,"Cases received, per doubling",1.0094606924088065,0.951970337921246,1.0677288234193532,0.62,each doubling
+withdrawn,Main result,north,Northern court region,0.9998408668002478,0.8562917261446861,1.2116446598385169,0.465,yes or no
+withdrawn,Main result,log2_size,"Cases received, per doubling",1.1161516412483303,0.9771315625304811,1.1826421774157252,0.943,each doubling
+withdrawn,Check: equal weight,north,Northern court region,1.084890333799467,0.9443413055049048,1.2593885724956715,0.874,yes or no
+withdrawn,Check: equal weight,log2_size,"Cases received, per doubling",0.9964973069818821,0.9291696667463165,1.0591086947240724,0.5675,each doubling
+guilty,Main result,north,Northern court region,1.052242859181426,0.8828447774007463,1.194505274078691,0.732,yes or no
+guilty,Main result,log2_size,"Cases received, per doubling",0.9014847618719444,0.8468825475520069,0.9953822142676608,0.981,each doubling
+guilty,Check: equal weight,north,Northern court region,0.9943217690470788,0.8644525480126126,1.1278382673311929,0.517,yes or no
+guilty,Check: equal weight,log2_size,"Cases received, per doubling",0.9738874144231351,0.9043406652027095,1.0491361361603722,0.736,each doubling
+collapse,Main result,north,Northern court region,1.0126175284315504,0.8699169066136578,1.1978574375877105,0.5855,yes or no
+collapse,Main result,log2_size,"Cases received, per doubling",0.9680998407117408,0.9247842084471354,1.0025810439975202,0.9685,each doubling
+collapse,Check: equal weight,north,Northern court region,0.9746785788821711,0.756039139224233,1.2255913600820543,0.5685,yes or no
+collapse,Check: equal weight,log2_size,"Cases received, per doubling",0.9991539118281414,0.9341978867023474,1.0841275728862025,0.548,each doubling

@@ -1,0 +1,24 @@
+check,result,detail
+Demographics has 35 rows and 36 columns,Pass,"(35, 36)"
+Only Oxford's census families was estimated,Pass,"30,940"
+lone_parent_pct equals lone_parent / census_families,Pass,largest gap 0.044 points
+hs_grad_pct_25_29 equals hs_grads_25_29 / population_25_29,Pass,largest gap 0.048 points
+immigrant_pct equals immigrants / population_private_hh,Pass,largest gap 0.048 points
+visible_minority_pct equals visible_minority / population_private_hh,Pass,largest gap 0.050 points
+lt_unemployment_rate equals lt_unemployed / labour_force_15plus,Pass,largest gap 0.049 points
+low_income_family_pct equals low_income_families / economic_families,Pass,largest gap 0.050 points
+child_low_income_pct equals low_income_children / children_17_under,Pass,largest gap 0.046 points
+"Offences has 1,674 rows and 21 columns",Pass,"(1674, 21)"
+Every health unit name joins,Pass,35 units
+Every court has all 31 offence types,Pass,54 courts
+Every court has a region,Pass,
+Every retail theme offence exists in the data,Pass,
+Disposals add up,Pass,
+Recalculated share of cases matches the source,Pass,
+Recalculated trial rate matches the source,Pass,
+Negative counts are the four known transfer adjustments,Pass,
+Only Wellington-Dufferin-Guelph spans two court regions,Pass,placed in the region with most of its cases
+Short unit names are unique,Pass,
+No cases lost: court totals equal the source,Pass,"20,524"
+"Health unit totals plus Ottawa, if left out, equal the source",Pass,"19,635 + 889"
+No blanks in the health unit table,Pass,

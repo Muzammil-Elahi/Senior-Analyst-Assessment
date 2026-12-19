@@ -1,0 +1,10 @@
+check,result,detail
+Count-model fits satisfy their score equations,Pass,35 fits
+Lasso solutions satisfy their optimality conditions,Pass,6 fits
+Leave-one-out by weights equals refitting without the row,Pass,"all areas, model M3"
+Ridge matches the augmented least-squares solution,Pass,
+Bootstrap draws without any northern area are rare,Pass,0 of 2000 drawn out
+Selected models have low overlap between predictors (variance inflation under 5),Pass,worst 1.78
+Ridge cannot predict shuffled outcomes (honest cross-validation),Pass,average R-squared -0.10 over 5 shuffles
+Bootstrap intervals are stable across two seeds,Pass,largest gap 0.008 in rate ratio
+No blanks in the model tables,Pass,

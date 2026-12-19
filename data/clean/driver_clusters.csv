@@ -1,0 +1,16 @@
+driver,label,cluster
+lone_parent_female_pct,Female lone-parent families (% of families),lone_parent_pct
+lone_parent_pct,Lone-parent families (% of families),lone_parent_pct
+lone_parent_male_pct,Male lone-parent families (% of families),lone_parent_male_pct
+avg_income_2010,"Average income, 15 and over",avg_income_2010
+employment_rate_25_54,"Employment rate, 25 to 54",lt_unemployment_rate
+unemployment_rate,Unemployment rate,lt_unemployment_rate
+lt_unemployment_rate,Long-term unemployment rate,lt_unemployment_rate
+low_income_family_pct,Families in low income,low_income_family_pct
+child_low_income_pct,Children in low-income families,low_income_family_pct
+hs_grad_pct_25_29,"High school graduates, 25 to 29",postsec_pct_25_54
+postsec_pct_25_54,"Post-secondary graduates, 25 to 54",postsec_pct_25_54
+immigrant_pct,Immigrants (% of population),visible_minority_pct
+recent_imm_pct_of_pop,Recent immigrants (% of population),visible_minority_pct
+recent_imm_pct_of_imm,Recent arrivals (% of immigrants),visible_minority_pct
+visible_minority_pct,Visible minority (% of population),visible_minority_pct

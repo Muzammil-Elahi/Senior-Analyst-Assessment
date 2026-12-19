@@ -1,0 +1,36 @@
+outcome,model,terms,n_terms,dev_explained,loo_dev_explained,loo_rmse_log,selected
+all,M0,None,0,0.0,0.0,0.5764870427402047,False
+all,M1,Northern area (against the rest of Ontario),1,0.5213152870314697,0.48862182621841543,0.3905026844267314,False
+all,M2,"Northern area (against the rest of Ontario), Immigrants (% of population)",2,0.6072015912174442,0.4628333493260871,0.3520244538273573,False
+all,M3,"Northern area (against the rest of Ontario), Immigrants (% of population), High school graduates, 25 to 29",3,0.7104397714001192,0.6028161237107441,0.33152904485984247,True
+all,M4,"Northern area (against the rest of Ontario), Immigrants (% of population), Male lone-parent families (% of families)",3,0.7074527175922616,0.6068870429161239,0.335537487825599,False
+stock_loss,M0,None,0,0.0,0.0,0.4786993261540842,False
+stock_loss,M1,Northern area (against the rest of Ontario),1,0.281372865820947,0.242374814220631,0.37533497747280403,True
+stock_loss,M2,"Northern area (against the rest of Ontario), Immigrants (% of population)",2,0.35132231959869253,0.12519637606463208,0.3774086202081771,False
+stock_loss,M3,"Northern area (against the rest of Ontario), Immigrants (% of population), High school graduates, 25 to 29",3,0.40394502084455763,0.1687483963371389,0.38292877203403614,False
+stock_loss,M4,"Northern area (against the rest of Ontario), Immigrants (% of population), Male lone-parent families (% of families)",3,0.446995618989085,0.2413926483323796,0.3667127939331766,False
+store_damage,M0,None,0,0.0,0.0,0.7819323513786219,False
+store_damage,M1,Northern area (against the rest of Ontario),1,0.5662973893785851,0.5326034246109699,0.5371847792208441,False
+store_damage,M2,"Northern area (against the rest of Ontario), Immigrants (% of population)",2,0.7685877490364528,0.7095646556222867,0.4370587579466104,False
+store_damage,M3,"Northern area (against the rest of Ontario), Immigrants (% of population), High school graduates, 25 to 29",3,0.8178763734762864,0.7691518441995335,0.44910883261435713,True
+store_damage,M4,"Northern area (against the rest of Ontario), Immigrants (% of population), Male lone-parent families (% of families)",3,0.7911795322577587,0.7088371222114651,0.4262819363097668,False
+safety,M0,None,0,0.0,0.0,0.5544735907965663,False
+safety,M1,Northern area (against the rest of Ontario),1,0.36237405292618663,0.2816398097784193,0.4259121887165756,True
+safety,M2,"Northern area (against the rest of Ontario), Immigrants (% of population)",2,0.3700890804430713,0.092888639663542,0.4486973519070839,False
+safety,M3,"Northern area (against the rest of Ontario), Immigrants (% of population), High school graduates, 25 to 29",3,0.5113717776610058,0.2816557389529991,0.4292887868669605,False
+safety,M4,"Northern area (against the rest of Ontario), Immigrants (% of population), Male lone-parent families (% of families)",3,0.5275596532681635,0.2963861484747934,0.46556781242144457,False
+ycja,M0,None,0,0.0,0.0,1.0554237674884588,False
+ycja,M1,Northern area (against the rest of Ontario),1,0.3190203506660081,0.283509896161791,0.9000274398404403,False
+ycja,M2,"Northern area (against the rest of Ontario), Immigrants (% of population)",2,0.7453127770617429,0.7158038689675633,0.6340103618423318,True
+ycja,M3,"Northern area (against the rest of Ontario), Immigrants (% of population), High school graduates, 25 to 29",3,0.7635682177021054,0.7316755400942463,0.6336511913126603,False
+ycja,M4,"Northern area (against the rest of Ontario), Immigrants (% of population), Male lone-parent families (% of families)",3,0.76536962946636,0.726969069753246,0.6100069128191766,False
+other,M0,None,0,0.0,0.0,0.5412274948582622,False
+other,M1,Northern area (against the rest of Ontario),1,0.5143550321830469,0.47409826515026354,0.3620647117153671,False
+other,M2,"Northern area (against the rest of Ontario), Immigrants (% of population)",2,0.5549505463163797,0.37474849253624154,0.3464848248866519,False
+other,M3,"Northern area (against the rest of Ontario), Immigrants (% of population), High school graduates, 25 to 29",3,0.6700140534143926,0.530181152131936,0.3285154903480319,False
+other,M4,"Northern area (against the rest of Ontario), Immigrants (% of population), Male lone-parent families (% of families)",3,0.675262690348277,0.5504228380625686,0.33357002115285267,True
+trial,M0,None,0,0.0,0.0,,True
+trial,M1,Northern area (against the rest of Ontario),1,0.0006395161554365592,-0.31719501252217763,,False
+trial,M2,"Northern area (against the rest of Ontario), Immigrants (% of population)",2,0.033588568393117746,-0.5367487556915225,,False
+trial,M3,"Northern area (against the rest of Ontario), Immigrants (% of population), High school graduates, 25 to 29",3,0.16173141825380877,-0.7249152122968996,,False
+trial,M4,"Northern area (against the rest of Ontario), Immigrants (% of population), Male lone-parent families (% of families)",3,0.13749378137245072,-1.1953265682958385,,False

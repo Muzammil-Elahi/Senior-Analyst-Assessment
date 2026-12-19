@@ -1,0 +1,102 @@
+{
+ "courts_communities": {
+  "file": "courts_communities.png",
+  "w": 1416,
+  "h": 852
+ },
+ "courts_models": {
+  "file": "courts_models.png",
+  "w": 1416,
+  "h": 382
+ },
+ "courts_withdrawn": {
+  "file": "courts_withdrawn.png",
+  "w": 1416,
+  "h": 2114
+ },
+ "courts_withdrawn_short": {
+  "file": "courts_withdrawn_short.png",
+  "w": 1416,
+  "h": 1160
+ },
+ "dashboard_courts": {
+  "file": "dashboard_courts.png",
+  "w": 2560,
+  "h": 1640
+ },
+ "dashboard_models": {
+  "file": "dashboard_models.png",
+  "w": 2560,
+  "h": 1640
+ },
+ "dashboard_overview": {
+  "file": "dashboard_overview.png",
+  "w": 2560,
+  "h": 1640
+ },
+ "drivers_all": {
+  "file": "drivers_all.png",
+  "w": 1416,
+  "h": 852
+ },
+ "drivers_store_damage": {
+  "file": "drivers_store_damage.png",
+  "w": 1416,
+  "h": 852
+ },
+ "journey_days": {
+  "file": "journey_days.png",
+  "w": 1416,
+  "h": 1274
+ },
+ "journey_regions": {
+  "file": "journey_regions.png",
+  "w": 1416,
+  "h": 698
+ },
+ "journey_trialdate": {
+  "file": "journey_trialdate.png",
+  "w": 1416,
+  "h": 482
+ },
+ "models_forest_store_damage": {
+  "file": "models_forest_store_damage.png",
+  "w": 1416,
+  "h": 502
+ },
+ "models_region_store_damage": {
+  "file": "models_region_store_damage.png",
+  "w": 1416,
+  "h": 642
+ },
+ "ottawa_check": {
+  "file": "ottawa_check.png",
+  "w": 1416,
+  "h": 802
+ },
+ "retail_stock_loss": {
+  "file": "retail_stock_loss.png",
+  "w": 1416,
+  "h": 1612
+ },
+ "retail_store_damage": {
+  "file": "retail_store_damage.png",
+  "w": 1416,
+  "h": 1612
+ },
+ "trial_areas": {
+  "file": "trial_areas.png",
+  "w": 1416,
+  "h": 842
+ },
+ "trial_offence": {
+  "file": "trial_offence.png",
+  "w": 1416,
+  "h": 1274
+ },
+ "youth_act": {
+  "file": "youth_act.png",
+  "w": 1416,
+  "h": 852
+ }
+}

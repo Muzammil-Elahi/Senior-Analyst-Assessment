@@ -1,0 +1,9 @@
+check,result,detail
+Trials add up across areas,Pass,430 trials
+Expected trials equal observed trials in total,Pass,
+Rank correlations match pandas,Pass,120 pairs
+Permutation p-values are stable across two random seeds,Pass,largest gap 0.015
+Q-values never fall below p-values,Pass,
+Intervals contain the estimate,Pass,
+No blanks in the correlation table,Pass,
+Youth-act comparison reproduces the separate correlations,Pass,

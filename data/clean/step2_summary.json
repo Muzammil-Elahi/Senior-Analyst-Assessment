@@ -1,0 +1,23 @@
+{
+ "areas": 35,
+ "northern_areas": 7,
+ "north_rate": 20.723356159829798,
+ "rest_rate": 7.014474413390265,
+ "rho_ycja_vs_other_rates": 0.6585434173669467,
+ "trials": 430,
+ "disposed": 21384,
+ "chi_square": 164.96653809550486,
+ "chi_df": 34,
+ "chi_p": 4.999750012499375e-05,
+ "rho_trial_vs_mix": 0.17676307908044098,
+ "areas_five_trials_or_fewer": 20,
+ "areas_no_trials": 2,
+ "big_cluster": [
+  "Immigrants (% of population)",
+  "Recent immigrants (% of population)",
+  "Recent arrivals (% of immigrants)",
+  "Visible minority (% of population)"
+ ],
+ "min_abs_in_cluster": 0.6285914567694264,
+ "rho_north_vs_immigrant_pct": -0.5588826852404959
+}
