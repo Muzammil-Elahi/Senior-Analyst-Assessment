@@ -18,8 +18,8 @@ Canadian Tire Advanced Analytics case study. It combines Ontario youth court cas
 README.md                      this file
 EXECUTION_PLAN.md              plan, decisions, findings for each step, run order
 requirements.txt               Python packages for the scripts
-Ontario Open Data Crime Statistics.xlsx    source data (never changed)
-Advanced Analytics case study.docx         the brief
+Ontario Open Data Crime Statistics.xlsx    source data (not in the repo, see below)
+Advanced Analytics case study.docx         the brief (not in the repo, see below)
 scripts/                       every step, numbered in run order
 data/clean/                    checked data written by the scripts
 deliverables/
@@ -30,6 +30,8 @@ deliverables/
   images/                      dashboard screenshots used in the deck and report
   facts.json                   every number used in the deck and report
 ```
+
+**Files not in the repo.** The source data workbook and the case study brief are listed in `.gitignore` and are not tracked. To reproduce the analysis, place `Ontario Open Data Crime Statistics.xlsx` in the project folder (next to this file) before running the scripts. The checked data in `data/clean/` is included, so the dashboard runs without it.
 
 ## Run the dashboard
 
